@@ -1,0 +1,13 @@
+@page{size:A4;margin:14mm}
+@media print{
+  body,.result-body{background:#fff!important;color:#000!important;font-size:10pt}
+  .no-print,.site-footer{display:none!important}
+  .container{width:100%;max-width:none;margin:0;padding:0}
+  .application-paper{border:0;box-shadow:none;padding:0;margin:0;width:100%}
+  .paper-top,.application-meta,.paper-section{break-inside:avoid}
+  .paper-section h2{background:#eee!important;color:#000!important;border-left:3px solid #333!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .application-meta{background:#f3f3f3!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .paper-field strong{font-size:9pt}
+  .photo-wrap{position:absolute}
+  a{color:#000;text-decoration:none}
+}
